@@ -1,22 +1,22 @@
 {
-  "lastRun": "2026-12-13T10:42:11.029Z",
-  "date": "2026-12-13",
-  "total": 2120,
+  "lastRun": "2026-12-14T11:26:26.169Z",
+  "date": "2026-12-14",
+  "total": 2137,
   "sources": {
-    "design:rising": 77,
+    "design:rising": 81,
     "devops:popular": 300,
     "backend:popular": 300,
     "ai-ml:popular": 300,
-    "devops:rising": 79,
+    "devops:rising": 82,
     "design:popular": 300,
     "database:rising": 59,
-    "ai-ml:rising": 143,
+    "ai-ml:rising": 151,
     "database:popular": 300,
-    "backend:rising": 16,
+    "backend:rising": 19,
     "frontend:rising": 60,
     "frontend:popular": 300,
     "watchlist": 5
   },
   "mapVersion": 1,
-  "historyDays": 54
+  "historyDays": 55
 }
